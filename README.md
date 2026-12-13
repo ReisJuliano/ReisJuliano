@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Juliano 👋</h1>
+<h1 align="center">Hi, I'm Diogo 👋</h1>
 
 <p align="center">
   Full-stack &amp; mobile developer — I build end-to-end products and take things apart to understand how they work.
